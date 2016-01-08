@@ -1,6 +1,6 @@
 # Fonctionnement de la librairie
 La librairie se situe dans le dossier "lib".
-C'est une libraire en javascript programmée en orienté objet, et séparé en différents fichiers correspondant aux différentes fonctions de la librairie.
+C'est une libraire en javascript programmée en orienté objet, et séparé en différents fichiers correspondants aux différentes fonctions de la librairie.
 
 ##I-   Le fichier "emploi_du_temps.js"
 
@@ -28,7 +28,7 @@ Créé l'emploi du temps au format iCal ou CSV: ajoute toutes les informations p
 
 ##II-   Le fichier "csv.js"
 
-Contient le parser qui permet d'importer un fichier au format csv. (en appelant la fonction "parsefile").
+Contient le parser qui permet d'importer un fichier au format csv (en appelant la fonction "parsefile").
 
 ##III-   Le fichier "ical_parser.js"
 
