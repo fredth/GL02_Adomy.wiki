@@ -2,7 +2,7 @@
 La librairie se situe dans le dossier "lib".
 C'est une libraire en javascript programmée en orienté objet, et séparé en différents fichiers correspondant aux différentes fonctions de la librairie.
 
-## Le fichier "emploi_du_temps.js"
+  ## Le fichier "emploi_du_temps.js"
 
 Le fichier emploi_du_temps est le fichier dans lequel se trouvent les fonctions de traitement des emplois du temps. Il possède un tableau de booléens correspondant aux interventions sur une semaine (pdt), un tableau d'interventions et un objet intervenant (défini dans le constructeur de l'emploi du temps).
 Les différentes fonctions appelables de emploi_du_temps sont :
